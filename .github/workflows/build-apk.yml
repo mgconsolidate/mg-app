@@ -21,6 +21,9 @@ jobs:
       - name: Installer le SDK Android
         uses: android-actions/setup-android@v3
 
+      - name: Accepter les licences Android
+        run: yes | sdkmanager --licenses || true
+
       - name: Installer la plateforme Android 34
         run: sdkmanager "platforms;android-34" "build-tools;34.0.0"
 
